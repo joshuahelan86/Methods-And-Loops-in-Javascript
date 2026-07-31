@@ -1,0 +1,36 @@
+<html>
+<head>
+    <title>Methods And Loops - JavaScript</title>
+</head>
+<body>
+
+    <h2>Methods and Loops</h2>
+
+    <p id="numbers"></p>
+    <p id="date"></p>
+    <p id="rounded"></p>
+
+    <script>
+        
+        let output = "";
+        for (let i = 1; i <= 10; i++) {
+            output += Math.floor(Math.random() * 100) + " ";
+
+        }
+
+        document.getElementById("numbers").innerHTML =
+            "<b>Random Numbers:</b> " + output;
+
+        let currentDate = new Date();
+        document.getElementById("date").innerHTML =
+            "<b>Current Date:</b> " + currentDate;
+
+        let randomNumber = Math.random() * 100;
+        let roundedNumber = Math.round(randomNumber);
+
+        document.getElementById("rounded").innerHTML =
+            "<b>Rounded Random Number:</b> " + roundedNumber;
+    </script>
+
+</body>
+</html>
